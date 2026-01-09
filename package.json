@@ -1,0 +1,16 @@
+{
+  "name": "buntui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "demo": "bun run sandbox/demo.ts",
+    "app-demo": "bun run sandbox/app_demo.ts",
+    "widgets-demo": "bun run sandbox/widgets_demo.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/node": "latest",
+    "typescript": "^5.6.3"
+  }
+}
